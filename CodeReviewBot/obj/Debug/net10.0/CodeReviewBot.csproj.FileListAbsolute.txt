@@ -1,0 +1,14 @@
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\bin\Debug\net10.0\CodeReviewBot.exe
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\bin\Debug\net10.0\CodeReviewBot.deps.json
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\bin\Debug\net10.0\CodeReviewBot.runtimeconfig.json
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\bin\Debug\net10.0\CodeReviewBot.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\bin\Debug\net10.0\CodeReviewBot.pdb
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.AssemblyInfoInputs.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.AssemblyInfo.cs
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.csproj.CoreCompileInputs.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\refint\CodeReviewBot.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.pdb
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\CodeReviewBot.genruntimeconfig.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\repositories\CodeReviewBot\CodeReviewBot\obj\Debug\net10.0\ref\CodeReviewBot.dll
